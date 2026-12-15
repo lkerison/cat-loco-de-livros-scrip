@@ -187,3 +187,93 @@ footer {
     color: #3b2a1e;
     background: linear-gradient(135deg, #D7C0A8, #E5D3B3);
 }
+
+.carrinho {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.carrinho-vazio {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.carrinho-vazio h2 {
+    color: #3b2a1e;
+    margin-bottom: 15px;
+}
+
+.carrinho-vazio p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.total-carrinho {
+    border-top: 2px solid #e5d3b3;
+    padding-top: 20px;
+    margin-top: 25px;
+    text-align: right;
+}
+
+.total-carrinho h3 {
+    color: #1e8449;
+    margin-bottom: 15px;
+}
+
+
+
+.contato {
+    max-width: 650px;
+    margin: auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.contato h2 {
+    color: #3b2a1e;
+    margin-bottom: 15px;
+}
+
+.contato p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.form-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-contato label {
+    color: #3b2a1e;
+    font-weight: bold;
+}
+
+.form-contato input,
+.form-contato textarea {
+    padding: 12px;
+    border: 1px solid #c9a97c;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.form-contato input:focus,
+.form-contato textarea:focus {
+    outline: 2px solid #8b5e3c;
+}
+
+.form-contato textarea {
+    resize: vertical;
+}
+
+.form-contato button {
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
