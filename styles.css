@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -67,18 +68,18 @@ h1 {
     border-bottom: 2px solid #8b5e3c;
 }
 
+
 .carrossel {
     position: relative;
 }
 
 .catalogo {
     display: flex;
+    flex-wrap: wrap;
     gap: 25px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
     padding: 15px 5px 25px;
 }
+
 
 .seta {
     position: absolute;
@@ -101,8 +102,14 @@ h1 {
     background-color: #3b2a1e;
 }
 
-.seta-esq { left: -22px; }
-.seta-dir { right: -22px; }
+.seta-esq {
+    left: -22px;
+}
+
+.seta-dire {
+    right: -22px;
+}
+
 
 .livro {
     background-color: #fff;
@@ -110,7 +117,6 @@ h1 {
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
     overflow: hidden;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
-
     display: flex;
     flex-direction: column;
     flex: 0 0 260px;
@@ -156,6 +162,7 @@ h1 {
     margin-bottom: 10px;
 }
 
+
 .btn {
     text-align: center;
     padding: 10px;
@@ -171,6 +178,7 @@ h1 {
 .btn:hover {
     background-color: #6f4a2e;
 }
+
 
 footer {
     text-align: center;
