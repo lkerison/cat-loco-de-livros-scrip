@@ -1,91 +1,134 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
-    <title> Coffee and books </title>
+    <title>Coffee and Books</title>
 </head>
 
 <body>
 
     <header>
         <nav class="navbar">
-            <h2 class="nav-logo"> Coffee and books </h2>
+            <h2 class="nav-logo">Coffee and Books</h2>
 
             <ul class="nav-links">
-                <li> <a href="contato.html"> Categorias </a></li>
-                <li> <a href="carrinho"> Carrinho </a></li>
-                <li> <a href="contato.html"> Contato </a></li>
+                <li><a href="carrinho">Carrinho</a></li>
+                <li><a href="contato.html">Contato</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <h1> Catalago de Livros </h1>
+        <h1>Catálogo de Livros</h1>
 
         <div class="container">
-            
+
+
             <section class="categoria" id="classicos">
-                <h2> Classicos Brasileiros </h2>
 
-                <div class="carrosel">
-                    <button class="seta seta-esq" aria-label="Livros anteriores"> ‹ </button>
-                </div>
+                <h2>Clássicos Brasileiros</h2>
 
-                <div class="catalogo">
-                    
-                    <article class="livro">
-                        <img src="https://covers.openlibrary.org/b/id/10558903-M.jpg" alt=" Capa do livro Dom Casmurro ">
-                        <div class="livro-info">
-                            <div>
-                                <h3> Dom Casmurro </h3>
-                                <p class="livro-autor"> Machado de Assis </p>
-                                <p class="livro-preco"> R$ 35,00</p>
+                <div class="carrossel">
+
+                    <button class="seta seta-esq" aria-label="Livros anteriores">
+                        ‹
+                    </button>
+
+                    <div class="catalogo">
+
+                        <article class="livro">
+                            <img src="https://covers.openlibrary.org/b/id/10558903-M.jpg"
+                                alt="Capa do livro Dom Casmurro">
+
+                            <div class="livro-info">
+                                <div>
+                                    <h3>Dom Casmurro</h3>
+                                    <p class="livro-autor">Machado de Assis</p>
+                                    <p class="livro-preco">R$ 35,00</p>
+                                </div>
+
+                                <a href="finalizar_compras.html" class="btn">Comprar</a>
                             </div>
-                            <a href="finalizar_compras.html" class="btn"> Comprar </a>
-                        </div>
-                    </article>
+                        </article>
 
-                    <article class="livro">
-                        <img src="https://covers.openlibrary.org/b/id/14822565-M.jpg" alt=" Capa do Livro Memorias Postumas de Bras Cubas ">
-                        <div class="livro-info">
-                            <div>
-                                <h3> Memorias Postumas de Bras Cubas </h3>
-                                <p class="livro-autor"> Machado de Assis </p>
-                                <p class="livro-preco"> R$ 42,00 </p>
+                        <article class="livro">
+                            <img src="https://covers.openlibrary.org/b/id/14822565-M.jpg"
+                                alt="Capa do livro Memórias Póstumas de Brás Cubas">
+
+                            <div class="livro-info">
+                                <div>
+                                    <h3>Memórias Póstumas de Brás Cubas</h3>
+                                    <p class="livro-autor">Machado de Assis</p>
+                                    <p class="livro-preco">R$ 42,00</p>
+                                </div>
+
+                                <a href="finalizar_compras.html" class="btn">Comprar</a>
                             </div>
-                            <a href="finalizar_compras.html" class="btn"> Comprar </a>
-                        </div>
-                    </article>
+                        </article>
 
-                    <div>
-                        <button class="seta seta-dire" aria-label="Proximo livros"> › </button>
                     </div>
+
+                    <button class="seta seta-dire" aria-label="Próximos livros">
+                        ›
+                    </button>
 
                 </div>
 
             </section>
 
 
+          
             <section class="categoria" id="terror">
-                <h2> Terror </h2>
 
-                <div class="carrosel">
-                    <div class="catalago">
-                        <article class="livro">
-                            
-                        </article>
-                    </div>
+                <h2>Terror</h2>
+
+                <div class="catalogo">
+
+                    <article class="livro">
+                        <img src="https://covers.openlibrary.org/b/id/14563910-L.jpg"
+                            alt="Capa do livro It: A Coisa">
+
+                        <div class="livro-info">
+                            <div>
+                                <h3>It: A Coisa</h3>
+                                <p class="livro-autor">Stephen King</p>
+                                <p class="livro-preco">R$ 80,00</p>
+                            </div>
+
+                            <a href="finalizar_compras.html" class="btn">Comprar</a>
+                        </div>
+                    </article>
+
+                    <article class="livro">
+                        <img src="https://covers.openlibrary.org/b/id/15140681-M.jpg"
+                            alt="Capa do livro It">
+
+                        <div class="livro-info">
+                            <div>
+                                <h3>It</h3>
+                                <p class="livro-autor">Stephen King</p>
+                                <p class="livro-preco">R$ 76,00</p>
+                            </div>
+
+                            <a href="finalizar_compras.html" class="btn">Comprar</a>
+                        </div>
+                    </article>
+
                 </div>
+
             </section>
 
         </div>
     </main>
 
-    <footer div class="footer">
-        <p> Livraria Clássicos Brasileiros</p>
+    <footer class="footer">
+        <p>Livraria Clássicos Brasileiros</p>
     </footer>
 
 </body>
+
 </html>
