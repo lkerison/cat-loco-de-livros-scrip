@@ -1,11 +1,11 @@
 
-// Recupera os livros salvos no carrinho
+
 let carrinho = JSON.parse(localStorage.getItem("carrinho")) || [];
 
-// Seleciona os botões de comprar
+
 const botoesComprar = document.querySelectorAll(".adicionar-carrinho");
 
-// Adiciona os livros ao carrinho
+
 botoesComprar.forEach(function(botao) {
 
     botao.addEventListener("click", function() {
@@ -14,7 +14,7 @@ botoesComprar.forEach(function(botao) {
         const preco = Number(botao.dataset.preco);
         const imagem = botao.dataset.imagem;
 
-        // Verifica se o livro já está no carrinho
+
         const livroExistente = carrinho.find(function(livro) {
             return livro.nome === nome;
         });
@@ -30,7 +30,7 @@ botoesComprar.forEach(function(botao) {
             });
         }
 
-        // Salva os livros no navegador
+
         localStorage.setItem("carrinho", JSON.stringify(carrinho));
 
         alert("Livro adicionado ao carrinho!");
@@ -39,7 +39,6 @@ botoesComprar.forEach(function(botao) {
 });
 
 
-// Exibe os livros na página do carrinho
 const listaCarrinho = document.getElementById("lista-carrinho");
 
 if (listaCarrinho) {
