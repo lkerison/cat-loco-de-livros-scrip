@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -6,17 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
-    <title>Coffee and Books</title>
+    <title>Catálogo - Coffee and Books</title>
 </head>
 
 <body>
 
     <header>
         <nav class="navbar">
-            <h2 class="nav-logo">Coffee and Books</h2>
+            <a href="parte.html" class="nav-logo">Coffee and Books</a>
 
             <ul class="nav-links">
-                <li><a href="carrinho">Carrinho</a></li>
+                <li><a href="parte.html">Catálogo</a></li>
+                <li><a href="carrinho.html">Carrinho</a></li>
                 <li><a href="contato.html">Contato</a></li>
             </ul>
         </nav>
@@ -27,14 +27,13 @@
 
         <div class="container">
 
-
             <section class="categoria" id="classicos">
 
                 <h2>Clássicos Brasileiros</h2>
 
                 <div class="carrossel">
 
-                    <button class="seta seta-esq" aria-label="Livros anteriores">
+                    <button type="button" class="seta seta-esq" aria-label="Livros anteriores">
                         ‹
                     </button>
 
@@ -42,7 +41,7 @@
 
                         <article class="livro">
                             <img src="https://covers.openlibrary.org/b/id/10558903-M.jpg"
-                                alt="Capa do livro Dom Casmurro">
+                                alt="Capa do livro Dom Casmurro" loading="lazy">
 
                             <div class="livro-info">
                                 <div>
@@ -51,13 +50,18 @@
                                     <p class="livro-preco">R$ 35,00</p>
                                 </div>
 
-                                <a href="finalizar_compras.html" class="btn">Comprar</a>
+                                <button type="button" class="btn adicionar-carrinho"
+                                    data-nome="Dom Casmurro"
+                                    data-preco="35.00"
+                                    data-imagem="https://covers.openlibrary.org/b/id/10558903-M.jpg">
+                                    Adicionar ao carrinho
+                                </button>
                             </div>
                         </article>
 
                         <article class="livro">
                             <img src="https://covers.openlibrary.org/b/id/14822565-M.jpg"
-                                alt="Capa do livro Memórias Póstumas de Brás Cubas">
+                                alt="Capa do livro Memórias Póstumas de Brás Cubas" loading="lazy">
 
                             <div class="livro-info">
                                 <div>
@@ -66,13 +70,18 @@
                                     <p class="livro-preco">R$ 42,00</p>
                                 </div>
 
-                                <a href="finalizar_compras.html" class="btn">Comprar</a>
+                                <button type="button" class="btn adicionar-carrinho"
+                                    data-nome="Memórias Póstumas de Brás Cubas"
+                                    data-preco="42.00"
+                                    data-imagem="https://covers.openlibrary.org/b/id/14822565-M.jpg">
+                                    Adicionar ao carrinho
+                                </button>
                             </div>
                         </article>
 
                     </div>
 
-                    <button class="seta seta-dire" aria-label="Próximos livros">
+                    <button type="button" class="seta seta-dire" aria-label="Próximos livros">
                         ›
                     </button>
 
@@ -81,7 +90,6 @@
             </section>
 
 
-          
             <section class="categoria" id="terror">
 
                 <h2>Terror</h2>
@@ -90,7 +98,7 @@
 
                     <article class="livro">
                         <img src="https://covers.openlibrary.org/b/id/14563910-L.jpg"
-                            alt="Capa do livro It: A Coisa">
+                            alt="Capa do livro It: A Coisa" loading="lazy">
 
                         <div class="livro-info">
                             <div>
@@ -99,13 +107,18 @@
                                 <p class="livro-preco">R$ 80,00</p>
                             </div>
 
-                            <a href="finalizar_compras.html" class="btn">Comprar</a>
+                            <button type="button" class="btn adicionar-carrinho"
+                                data-nome="It: A Coisa"
+                                data-preco="80.00"
+                                data-imagem="https://covers.openlibrary.org/b/id/14563910-L.jpg">
+                                Adicionar ao carrinho
+                            </button>
                         </div>
                     </article>
 
                     <article class="livro">
                         <img src="https://covers.openlibrary.org/b/id/15140681-M.jpg"
-                            alt="Capa do livro It">
+                            alt="Capa do livro It" loading="lazy">
 
                         <div class="livro-info">
                             <div>
@@ -114,7 +127,12 @@
                                 <p class="livro-preco">R$ 76,00</p>
                             </div>
 
-                            <a href="finalizar_compras.html" class="btn">Comprar</a>
+                            <button type="button" class="btn adicionar-carrinho"
+                                data-nome="It"
+                                data-preco="76.00"
+                                data-imagem="https://covers.openlibrary.org/b/id/15140681-M.jpg">
+                                Adicionar ao carrinho
+                            </button>
                         </div>
                     </article>
 
@@ -125,10 +143,11 @@
         </div>
     </main>
 
-    <footer class="footer">
-        <p>Livraria Clássicos Brasileiros</p>
+    <footer>
+        <p>Coffee and Books - Sua livraria virtual</p>
     </footer>
-<script src="script.js"></script>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
