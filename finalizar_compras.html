@@ -1,46 +1,78 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
-    <title>Finalizar Pedido - Livraria Clássicos</title>
-    
+    <title>Finalizar Pedido - Coffee and Books</title>
 </head>
+
 <body>
 
-    <div class="container">
-        <h1>Resumo do Pedido</h1>
+    <header>
+        <nav class="navbar">
+            <a href="parte.html" class="nav-logo">Coffee and Books</a>
 
-        <table class="tabela-pedido">
-            <thead>
-                <tr>
-                    <th>Produto</th>
-                    <th>Quantidade</th>
-                    <th>Subtotal</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td><strong>Item selecionado no catálogo</strong></td>
-                    <td>01</td>
-                    <td>R$ --,--</td>
-                </tr>
-            </tbody>
-        </table>
+            <ul class="nav-links">
+                <li><a href="parte.html">Catálogo</a></li>
+                <li><a href="carrinho.html">Carrinho</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
 
-        <div class="preco-total">
-            Total Estimado: R$ --,--
+    <main>
+        <div class="container">
+
+            <h1>Resumo do Pedido</h1>
+
+            <section class="carrinho">
+
+                <!-- Os itens do carrinho são preenchidos pelo script.js -->
+                <div id="resumo-pedido">
+                    <table class="tabela-pedido">
+                        <thead>
+                            <tr>
+                                <th>Produto</th>
+                                <th>Preço unitário</th>
+                                <th>Quantidade</th>
+                                <th>Subtotal</th>
+                            </tr>
+                        </thead>
+                        <tbody id="itens-pedido"></tbody>
+                    </table>
+
+                    <div class="preco-total" id="preco-total">Total: R$ 0,00</div>
+
+                    <div class="acoes">
+                        <a href="carrinho.html" class="btn btn-voltar">Voltar ao carrinho</a>
+                        <button type="button" class="btn" id="confirmar-pedido">Confirmar pedido</button>
+                    </div>
+                </div>
+
+                <div class="carrinho-vazio" id="pedido-vazio" hidden>
+                    <h2>Não há itens para finalizar.</h2>
+                    <p>Seu carrinho está vazio.</p>
+                    <a href="parte.html" class="btn">Ver catálogo</a>
+                </div>
+
+                <div class="carrinho-vazio" id="pedido-confirmado" hidden>
+                    <h2>Pedido realizado com sucesso!</h2>
+                    <p>Obrigado por comprar na Coffee and Books.</p>
+                    <a href="parte.html" class="btn">Voltar ao catálogo</a>
+                </div>
+
+            </section>
+
         </div>
+    </main>
 
-        <div class="acoes">
-            <a href="parte.html" class="btn btn-voltar">Voltar ao Catálogo</a>
-        </div>
-    </div>
-
-    <footer class="footer">
-        <p>Livraria Clássicos Brasileiros</p>
+    <footer>
+        <p>Coffee and Books - Sua livraria virtual</p>
     </footer>
 
+    <script src="script.js"></script>
 </body>
+
 </html>
