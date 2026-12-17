@@ -17,17 +17,18 @@ A interface foi desenvolvida para apresentar os livros por meio de um catálogo,
 
 ## 4. Funcionalidades implementadas
 
-- Catálogo de livros.
-- Organização dos livros por categorias.
-- Visualização das informações dos livros.
-- Opção de comprar livros.
-- Funcionalidade de adicionar livros ao carrinho.
+- Catálogo de livros, organizado por categorias (a seção Clássicos Brasileiros possui carrossel com setas).
+- Visualização das informações dos livros: título, autor e preço.
+- Adicionar livros ao carrinho, com os dados salvos no navegador.
+- Visualização do carrinho, com remoção de itens e cálculo do total.
+- Finalização da compra, com resumo do pedido (itens, quantidades, subtotais e total).
+- Formulário de contato com validação dos campos obrigatórios.
 
 ## 5. Instruções para executar o projeto
 
 1. Baixe ou clone o repositório do projeto.
 2. Abra a pasta do projeto no Visual Studio Code.
-3. Localize o arquivo `index.html`.
+3. Localize o arquivo `parte.html`, que é a página inicial do catálogo.
 4. Abra o arquivo em um navegador para visualizar o site.
 
 **Tecnologias utilizadas:**
