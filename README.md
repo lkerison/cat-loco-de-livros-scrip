@@ -4,10 +4,10 @@
 **Coffee and Books**
 
 ## 2. Integrantes
-- Kerison
-- Lucas
-- Chisthope
-- Kamily
+- Kerison Lucas De Araujo Lucena
+- Lucas Gabriel Da Silva Araujo
+- Chisthope Nathannael 
+- Kamily Barone Lucena
 
 ## 3. Tema e objetivo da interface
 
